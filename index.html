@@ -1,0 +1,408 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Khansa 💗</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #fff0f5;
+    color: #75465f;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+section {
+    min-height: 100vh;
+    padding: 65px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero {
+    background: linear-gradient(145deg,#ffe0ec,#e9ddff,#fff4f8);
+}
+
+h1 {
+    font-size: clamp(38px,9vw,65px);
+    margin: 20px 0;
+}
+
+h2 {
+    margin: 15px 0;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.9;
+    max-width: 580px;
+}
+
+button {
+    border: none;
+    background: #d982ad;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+    margin: 20px;
+    cursor: pointer;
+}
+
+button:active {
+    transform: scale(.95);
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    margin: 14px;
+    border-radius: 22px;
+    max-width: 480px;
+    width: 90%;
+    box-shadow: 0 8px 25px #eacddd;
+}
+
+.emoji {
+    font-size: 65px;
+    margin: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+#letter {
+    white-space: pre-line;
+    background: white;
+    padding: 28px;
+    border-radius: 22px;
+    max-width: 600px;
+    line-height: 2;
+    margin-top: 20px;
+    box-shadow: 0 5px 25px #eacddd;
+}
+
+#walk {
+    margin-top: 25px;
+    font-size: 24px;
+    animation: appear 1s ease;
+}
+
+.walking {
+    font-size: 48px;
+    animation: move 2s infinite alternate ease-in-out;
+}
+
+@keyframes move {
+    from { transform: translateX(-35px); }
+    to { transform: translateX(35px); }
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    pointer-events: none;
+    animation: float 5s linear forwards;
+    z-index: 5;
+}
+
+@keyframes float {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+footer {
+    padding: 30px;
+    background: #f9dce9;
+}
+</style>
+</head>
+
+<body>
+
+<!-- FIRST SCREEN -->
+
+<section class="hero">
+
+    <p>✨ A little surprise for someone special ✨</p>
+
+    <h1>KHANSA 💗</h1>
+
+    <div class="emoji">🎀 🦋 🎂</div>
+
+    <h2>HAPPY BIRTHDAY!</h2>
+
+    <p>
+        30 December 2026
+
+        Today is all about you.
+        So get comfortable, birthday girl!
+    </p>
+
+    <button onclick="start()">Open Your Gift 💌</button>
+
+</section>
+
+<!-- FUN SECTION -->
+
+<section>
+
+    <h1>A Little About You 🌷</h1>
+
+    <div class="card">
+        <h2>🌸 The Innocent One</h2>
+        <p>Probably the sweetest and most innocent person in this friendship.</p>
+    </div>
+
+    <div class="card">
+        <h2>🦋 A Special Human</h2>
+        <p>Some people enter your life and quietly become important.</p>
+    </div>
+
+    <div class="card">
+        <h2>😂 Friendship Status</h2>
+        <p>Two years together. Zero arguments. An achievement, honestly!</p>
+    </div>
+
+    <div class="card">
+        <h2>💗 No Replacement Available</h2>
+        <p>Sorry, Khansa. You're stuck with this friendship.</p>
+    </div>
+
+</section>
+
+<!-- OUR STORY -->
+
+<section>
+
+    <h1>Our Little Story 📖</h1>
+
+    <div class="card">
+        <h2>🌸 The Beginning</h2>
+        <p>Two girls meeting at the same academy, without knowing how special this friendship would become.</p>
+    </div>
+
+    <div class="card">
+        <h2>🚶‍♀️ The Little Walks</h2>
+        <p>Walking from one academy to another. Just ordinary days that became beautiful memories.</p>
+    </div>
+
+    <div class="card">
+        <h2>💌 The Distance</h2>
+        <p>Life took us onto different roads, but our friendship continued.</p>
+    </div>
+
+    <div class="card">
+        <h2>🎀 Today</h2>
+        <p>Two years of friendship, and still grateful that we met.</p>
+    </div>
+
+</section>
+
+<!-- WALK MEMORY -->
+
+<section style="background:#fce4ef">
+
+    <h1>One More Walk? 🥹</h1>
+
+    <p>
+        Remember our walks from one academy to another?
+        I wish we could experience those little moments again.
+    </p>
+
+    <button onclick="showWalk()">
+        Take me back 💗
+    </button>
+
+    <div id="walk" class="hidden">
+
+        <div class="walking">👭</div>
+
+        <h2>Walking together again...</h2>
+
+        <p>
+            Different roads now,
+            but the same friendship. 🌷
+        </p>
+
+    </div>
+
+</section>
+
+<!-- MESSAGE SECTION -->
+
+<section>
+
+    <h1>Some Things I Want You to Know 💌</h1>
+
+    <div class="card">
+        You're appreciated more than you know.
+    </div>
+
+    <div class="card">
+        I'm genuinely glad our paths crossed.
+    </div>
+
+    <div class="card">
+        Those academy days will always have a special place in my memories.
+    </div>
+
+    <div class="card">
+        I hope we make many more beautiful memories together.
+    </div>
+
+</section>
+
+<!-- SECRET LETTER -->
+
+<section>
+
+    <h1>A Letter For You ❤️</h1>
+
+    <p>
+        Okay, enough of the website tour.
+        Here's something from my heart.
+    </p>
+
+    <button onclick="openLetter()">
+        Open My Letter 💗
+    </button>
+
+    <div id="letter" class="hidden">
+
+        Dear Khansa,
+
+        HAPPY BIRTHDAY! 🎂
+
+        I don't even know where to start.
+
+        It's been two years since our friendship
+        began, and I'm genuinely grateful for it.
+
+        Sometimes I miss those academy days,
+        especially our walks from one academy
+        to another.
+
+        At that time, they seemed like ordinary
+        moments. But now they're memories
+        I wish I could experience again.
+
+        I hope you never lose that innocent,
+        beautiful part of yourself.
+
+        May this new year bring you happiness,
+        peace, success and everything you've
+        been wishing for.
+
+        Thank you for being a part of my life.
+
+        Here's to more years, more memories
+        and hopefully many more walks together.
+
+        Happy Birthday once again! ❤️
+
+        With love,
+        Your Friend 🌷
+
+    </div>
+
+</section>
+
+<!-- FINAL SURPRISE -->
+
+<section class="hero">
+
+    <div class="emoji">🎂💗🦋</div>
+
+    <h1>HAPPY BIRTHDAY KHANSA!</h1>
+
+    <h2>30.12.2026</h2>
+
+    <p>
+        Miles apart, but always a special part
+        of each other's story.
+    </p>
+
+    <button onclick="celebrate()">
+        Make a Wish! ✨
+    </button>
+
+    <h2 id="final"></h2>
+
+</section>
+
+<footer>
+    A little universe made especially for Khansa.
+    <br><br>
+    With love, from your friend. 💗
+</footer>
+
+<script>
+
+function start() {
+    celebrate();
+    document.getElementById("final");
+    document.querySelectorAll("section")[1]
+        .scrollIntoView({behavior:"smooth"});
+}
+
+function showWalk() {
+    document.getElementById("walk")
+        .classList.remove("hidden");
+}
+
+function openLetter() {
+    document.getElementById("letter")
+        .classList.remove("hidden");
+    document.getElementById("letter")
+        .scrollIntoView({behavior:"smooth"});
+}
+
+function celebrate() {
+
+    for(let i=0; i<60; i++) {
+
+        let item = document.createElement("div");
+
+        item.className = "heart";
+
+        item.innerHTML =
+            ["💗","🎀","✨","💕","🌸","🦋"]
+            [Math.floor(Math.random()*6)];
+
+        item.style.left = Math.random()*100 + "vw";
+
+        item.style.fontSize = "25px";
+
+        document.body.appendChild(item);
+
+        setTimeout(() => item.remove(),5000);
+    }
+
+    document.getElementById("final").innerText =
+        "May all your wishes come true! 🥹💗";
+}
+
+</script>
+
+</body>
+</html>
