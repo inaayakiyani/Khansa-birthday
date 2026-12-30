@@ -435,8 +435,15 @@ footer {
 <script>
 
 function start() {
+
+    let music = document.getElementById("birthdayMusic");
+
+    music.play();
+
+    document.getElementById("musicButton").innerText = "⏸ Pause Music";
+
     celebrate();
-    document.getElementById("final");
+
     document.querySelectorAll("section")[1]
         .scrollIntoView({behavior:"smooth"});
 }
